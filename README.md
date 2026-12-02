@@ -1,6 +1,6 @@
 <div align="center">
 
-# Cone da Silva
+# Cone Da Silva Rocano
 
 ### Desarollador de aplicaciones · Barcelona
 
@@ -26,10 +26,3 @@ Estudiando **2.º de Desarrollo de Aplicaciones Multiplataforma (DAM)** y tengo 
 <img src="https://skillicons.dev/icons?i=godot,html,css,nodejs,postgres,git,github,linux,windows,kotlin,java,bash,figma" alt="Godot, HTML, CSS, Node.js, PostgreSQL, Git, GitHub, Linux, Windows, Kotlin, Java, Bash y Figma" />
 
 </div>
-
----
-
-## 📚 Formación
-
-- **2.º de Desarrollo de Aplicaciones Multiplataforma (DAM)** — en curso
-- **Sistemas Microinformáticos y Redes (SMR/SMX)** — terminado
