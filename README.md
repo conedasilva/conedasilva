@@ -14,7 +14,7 @@ Estudiando **2.º de Desarrollo de Aplicaciones Multiplataforma (DAM)** y tengo 
 
 | Proyecto | Descripción |
 |---|---|
-| 🃏 **Tenebris** | Juego de cartas por turnos hecho principalmente con Godot y GDScript. |
+| 🃏 **Tenebris** | Juego de cartas por turnos. |
 | 🟣 **Splatter** · *En desarrollo* | Juego competitivo de plataformas donde 4 jugadores compiten por llegar a la meta esquivando obstáculos. |
 
 ---
